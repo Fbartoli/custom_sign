@@ -1,0 +1,10 @@
+{
+    "short_name": "Custom Sign",
+    "name": "Custom Sign Safe App",
+    "description": "Custom Sign integration for Safe wallet",
+      "icons": [],
+      "start_url": ".",
+      "display": "standalone",
+      "theme_color": "#000000",
+      "background_color": "#ffffff"
+    }
